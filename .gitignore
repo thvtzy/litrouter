@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+*.db
+scholar_cache.json
+Output_Vault/
+rtk.exe
